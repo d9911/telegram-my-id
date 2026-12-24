@@ -54,8 +54,9 @@ Windows: запустите `telegram-bot.exe --background-status` или
 - Журнал содержит ограниченный буфер очищенных событий в памяти; Telegram-токен в него
   не записывается. После завершения worker файл активного управления удаляется.
 
-Источники реализации: `src/background.rs`, `src/desktop/controller.rs`,
-`src/desktop/mod.rs`, `src/main.rs`, `src/bin/telegram-bot.rs`.
+Источники реализации: `rust/src/bootstrap/background.rs`,
+`rust/src/presentation/desktop/controller.rs`, `rust/src/presentation/desktop/mod.rs`,
+`rust/src/main.rs`, `rust/src/bin/telegram-bot.rs`.
 
 ## Проверка 26 октября 2026
 

@@ -1,0 +1,11 @@
+# The same line endings everywhere: the exported texts are compared character by character.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.jpg binary
+*.gif binary
+*.ttf binary
+*.icns binary
+*.ico binary
+*.webp binary
+*.woff2 binary

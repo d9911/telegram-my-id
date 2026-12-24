@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'Rubik';
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('../../fonts/rubik-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('../../fonts/rubik-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+1EF2-1EFF;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('../../fonts/rubik-cyrillic.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* The clay palette of the project badge. */
+:root {
+  --cream: #fffaf0;
+  --card: #f5f0e0;
+  --teal: #1a3a3a;
+  --lavender: #b8a4ed;
+  --peach: #ffb084;
+  --ochre: #e8b94a;
+  --pink: #ff4d8b;
+  --mint: #a4d4c5;
+  --cream-field: #e9dfc4;
+  --ink: #0a0a0a;
+  --body: #3a3a3a;
+
+  --field: var(--peach);
+  --font: 'Rubik', 'Apple SD Gothic Neo', 'Hiragino Sans', 'PingFang SC', 'Noto Sans KR', 'Noto Sans JP',
+    'Noto Sans SC', 'Malgun Gothic', 'Yu Gothic', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --gutter: clamp(1rem, 4vw, 3.5rem);
+  --page: 86rem;
+}

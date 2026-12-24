@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="page_title">Telegram My ID: a bot that tells you your ID</title>
+    <meta name="description" content="Try the commands of the Telegram My ID bot in the browser, then run your own copy from a native desktop app written in Rust." />
+    <meta name="theme-color" content="#ffb084" />
+    <link rel="canonical" href="https://d9911.github.io/telegram-my-id/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Telegram My ID" />
+    <meta property="og:description" content="Try the commands of the bot in the browser, then run your own copy from a native desktop app." />
+    <meta property="og:url" content="https://d9911.github.io/telegram-my-id/" />
+    <meta property="og:image" content="https://d9911.github.io/telegram-my-id/site/img/social.png" />
+    <meta property="og:image:alt" content="The preview page: a giant ID and a chat with the bot on a clay clipboard" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="site/img/icon-32.png" />
+    <link rel="apple-touch-icon" href="site/img/icon-192.png" />
+    <link rel="stylesheet" href="site/app/styles/tokens.css" />
+    <link rel="stylesheet" href="site/app/styles/base.css" />
+    <link rel="stylesheet" href="site/app/styles/layout.css" />
+    <link rel="stylesheet" href="site/features/language/language.css" />
+    <link rel="stylesheet" href="site/features/chat/ui/chat.css" />
+    <script type="module" src="site/app/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#chat" data-i18n="skip">Go to the chat</a>
+
+    <!-- Clay relief for the giant answer. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="clay" x="-5%" y="-10%" width="110%" height="130%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="soft" />
+        <feSpecularLighting in="soft" surfaceScale="6" specularConstant="0.55" specularExponent="14" lighting-color="#cfeee6" result="light">
+          <feDistantLight azimuth="235" elevation="42" />
+        </feSpecularLighting>
+        <feComposite in="light" in2="SourceAlpha" operator="in" result="light" />
+        <feDropShadow in="SourceGraphic" dx="0" dy="6" stdDeviation="4" flood-color="#0a1e1e" flood-opacity="0.35" result="base" />
+        <feMerge><feMergeNode in="base" /><feMergeNode in="light" /></feMerge>
+      </filter>
+    </svg>
+
+    <div class="hero" data-field>
+      <header class="header">
+        <div class="brand"><img src="site/img/icon-192.png" width="44" height="44" alt="" />Telegram My ID</div>
+        <div class="header__side">
+          <a class="header__link" href="https://github.com/d9911/telegram-my-id">GitHub</a>
+          <label class="language">
+            <span class="sr-only" data-i18n="language">Page language</span>
+            <select data-language>
+              <option value="en">English</option>
+              <option value="ru">Русский</option>
+              <option value="es">Español</option>
+              <option value="ko">한국어</option>
+              <option value="ja">日本語</option>
+              <option value="zh">简体中文</option>
+            </select>
+          </label>
+        </div>
+      </header>
+
+      <main class="hero__scene">
+        <div class="hero__story">
+          <div>
+            <h1 class="hero__title" data-i18n="title">Ask the bot, get your Telegram ID</h1>
+            <p class="hero__text" data-i18n="intro">Press a command on the clipboard. The replies are the real texts of the bot; the user Alex is made up.</p>
+          </div>
+          <div class="answer" data-answer aria-hidden="true"></div>
+        </div>
+
+        <section class="clipboard" id="chat" tabindex="-1" aria-label="Chat with the bot" data-i18n-label="chat" data-chat>
+          <div class="clipboard__clip">
+            <button class="clipboard__restart" type="button" aria-label="Start the chat again" data-i18n-label="restart" data-chat-restart>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.3-5.2L5 9M5 4v5h5" /></svg>
+            </button>
+          </div>
+          <div class="chat">
+            <div class="chat__head">
+              <p class="chat__name">Telegram My ID</p>
+              <p class="chat__state" data-i18n="state">Preview, not connected to Telegram</p>
+            </div>
+            <div class="chat__log" role="log" tabindex="0" aria-label="Messages" data-i18n-label="messages" data-chat-log></div>
+            <div class="commands" role="group" aria-label="Commands" data-i18n-label="commands" data-chat-commands></div>
+            <form class="composer" data-chat-form>
+              <input name="message" type="text" autocomplete="off" maxlength="300" aria-label="Message" placeholder="Message" data-i18n-label="message" data-i18n-placeholder="message" />
+              <button type="submit" data-i18n="send">Send</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="run" aria-labelledby="run-title">
+      <div>
+        <h2 id="run-title" data-i18n="run_title">Run your own bot</h2>
+        <ol class="run__steps">
+          <li>
+            <h3 data-i18n="step1_title">Get a token</h3>
+            <p data-i18n="step1_text">Write to @BotFather in Telegram, create a bot, and copy its token.</p>
+          </li>
+          <li>
+            <h3 data-i18n="step2_title">Build the app</h3>
+            <p data-i18n="step2_text">You need Rust 1.94+ and Python 3.11+; on a Mac, also Xcode Command Line Tools.</p>
+            <pre tabindex="0"><code>git clone https://github.com/d9911/telegram-my-id
+cd telegram-my-id
+make setup
+make local</code></pre>
+          </li>
+          <li>
+            <h3 data-i18n="step3_title">Start the bot</h3>
+            <p data-i18n="step3_text">Paste the token in the settings and press the start button. The token is never written to the settings file.</p>
+          </li>
+        </ol>
+      </div>
+      <figure>
+        <div class="run__shot"><img src="site/img/app.webp" width="1400" height="1025" loading="lazy" alt="The main window of the desktop app: status of the bot, event log, and start button" data-i18n-alt="shot_alt" /></div>
+        <figcaption class="run__note" data-i18n="shot_note">The app with the bot stopped. Its interface is in Russian.</figcaption>
+      </figure>
+    </section>
+
+    <footer class="footer">
+      <nav aria-label="Project links" data-i18n-label="links">
+        <ul class="footer__links">
+          <li><a href="https://github.com/d9911/telegram-my-id#readme" data-i18n="link_docs">Documentation</a></li>
+          <li><a href="https://github.com/d9911/telegram-my-id/blob/master/docs/ARCHITECTURE.md" data-i18n="link_architecture">Architecture</a></li>
+          <li><a href="https://github.com/d9911/telegram-my-id/issues" data-i18n="link_issues">Report a problem</a></li>
+        </ul>
+      </nav>
+      <div class="footer__bottom">
+        <p>© <span>2025–<time datetime="2026" data-current-year>2026</time></span></p>
+        <div class="design-prompt">
+          <div class="design-spot" data-design-spot aria-hidden="true"><img src="site/img/icon-192.png" width="30" height="30" alt="" draggable="false" /></div>
+          <p class="design-prompt__status" data-design-status role="status"></p>
+        </div>
+        <a class="footer__author" href="https://d9911.org/" rel="author">Denis Gutsuliak</a>
+      </div>
+    </footer>
+  </body>
+</html>

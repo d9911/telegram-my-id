@@ -32,8 +32,8 @@ rust-project.json
 .history
 .ionide
 /target
-/src/db/data/*
-!/src/db/data/.gitkeep
+/rust/src/db/data/*
+!/rust/src/db/data/.gitkeep
 .env
 /dist/
 .env.*

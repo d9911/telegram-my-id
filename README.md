@@ -1,184 +1,229 @@
+<div align="center">
+
+<img src="rust/assets/icons/telegram-my-id-512.png" width="140" alt="">
+
 # Telegram My ID
 
-<img src="assets/icons/telegram-my-id-128.png" width="112" alt="Clay-style Telegram My ID badge">
+**English** · [Русский](docs/README.ru.md) · [Español](docs/README.es.md) · [한국어](docs/README.ko.md) · [日本語](docs/README.ja.md) · [简体中文](docs/README.zh.md)
 
-[English](README.md) · [Русский](README.ru.md) · [Español](README.es.md)
+<img alt="Rust 1.94+" src="https://img.shields.io/badge/Rust%201.94%2B-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white"> <img alt="teloxide 0.17" src="https://img.shields.io/badge/teloxide%200.17-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"> <img alt="Tokio 1.54" src="https://img.shields.io/badge/Tokio%201.54-4B5563?style=for-the-badge"> <img alt="reqwest 0.12" src="https://img.shields.io/badge/reqwest%200.12-0B6B3F?style=for-the-badge"> <img alt="egui 0.35" src="https://img.shields.io/badge/egui%200.35-E8743B?style=for-the-badge"> <img alt="OpenGL" src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&amp;logo=opengl&amp;logoColor=white"> <img alt="AccessKit" src="https://img.shields.io/badge/AccessKit-333333?style=for-the-badge"> <img alt="rfd 0.17" src="https://img.shields.io/badge/rfd%200.17-55685C?style=for-the-badge"> <img alt="serde" src="https://img.shields.io/badge/serde-B3261E?style=for-the-badge"> <img alt="rand 0.10" src="https://img.shields.io/badge/rand%200.10-7AC132?style=for-the-badge"> <img alt="dotenvy 0.15" src="https://img.shields.io/badge/dotenvy%200.15-8A8000?style=for-the-badge"> <img alt="chrono 0.4" src="https://img.shields.io/badge/chrono%200.4-2D6CDF?style=for-the-badge"> <img alt="Python 3.11+" src="https://img.shields.io/badge/Python%203.11%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"> <img alt="dmgbuild" src="https://img.shields.io/badge/dmgbuild-555555?style=for-the-badge&amp;logo=apple&amp;logoColor=white"> <img alt="NSIS" src="https://img.shields.io/badge/NSIS-01B0F0?style=for-the-badge&amp;logo=nsis&amp;logoColor=white"> <img alt="MinGW-w64" src="https://img.shields.io/badge/MinGW--w64-4C6B8A?style=for-the-badge&amp;logo=mingww64&amp;logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"> <img alt="SHA-256" src="https://img.shields.io/badge/SHA--256-4B5563?style=for-the-badge"> <img alt="GNU Make" src="https://img.shields.io/badge/GNU%20Make-A42E2B?style=for-the-badge&amp;logo=gnu&amp;logoColor=white"> <img alt="HTML, CSS, JavaScript" src="https://img.shields.io/badge/HTML%2C%20CSS%2C%20JavaScript-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"> <img alt="Node.js 22" src="https://img.shields.io/badge/Node.js%2022-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"> <img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"> <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"> <img alt="SVG" src="https://img.shields.io/badge/SVG-B36B00?style=for-the-badge&amp;logo=svg&amp;logoColor=white"> <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&amp;logo=markdown&amp;logoColor=white">
 
-**A small Telegram bot. A proper desktop home.**
+<img alt="7 commands" src="https://img.shields.io/badge/7%20commands-7AC132?style=for-the-badge"> <img alt="6 languages" src="https://img.shields.io/badge/6%20languages-31ABDE?style=for-the-badge"> <img alt="Runs on your computer" src="https://img.shields.io/badge/Runs%20on%20your%20computer-8A8000?style=for-the-badge"> <img alt="Token is not saved" src="https://img.shields.io/badge/Token%20is%20not%20saved-333333?style=for-the-badge">
 
-A native macOS control room for a Telegram user-ID bot: start and stop it, inspect
-connection events, configure credentials, and preview its commands without sending messages.
-The desktop UI is Russian. Bot replies support Russian, English, Spanish, and Korean.
+**Need your Telegram ID?** Send the bot `/info_user` and it replies with your number. You run the bot yourself, from a small desktop app or from the terminal.
 
-Rust 2024 · Rust 1.94+ · egui / eframe 0.35 · teloxide 0.17
+<a href="https://github.com/d9911/telegram-my-id/releases/latest"><img alt="macOS 11+" src="https://img.shields.io/badge/macOS%2011%2B-000000?style=for-the-badge&amp;logo=apple&amp;logoColor=white"></a> <a href="https://github.com/d9911/telegram-my-id/releases/latest"><img alt="Ubuntu 24.04" src="https://img.shields.io/badge/Ubuntu%2024.04-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white"></a> <a href="https://github.com/d9911/telegram-my-id/releases/latest"><img alt="Windows x64" src="https://img.shields.io/badge/Windows%20x64-0078D4?style=for-the-badge"></a>
 
-![Telegram My ID: cream canvas, clay badge, and bot controls](assets/screenshots/overview.png)
+<a href="https://github.com/d9911/telegram-my-id/releases/latest"><b>Download the application</b></a> · <a href="https://d9911.github.io/telegram-my-id/">Try it in the browser</a> · <a href="docs/ARCHITECTURE.md">Architecture</a> · <a href="https://d9911.org/">Author’s site</a>
 
-This is the actual macOS application. The bot is stopped in this screenshot.
-Preview screenshots use the fictional Alex Example, ID `100000001`.
+[![Release](https://img.shields.io/github/v/release/d9911/telegram-my-id?label=release&color=7ac132)](https://github.com/d9911/telegram-my-id/releases/latest) [![Installers](https://github.com/d9911/telegram-my-id/actions/workflows/release.yml/badge.svg)](https://github.com/d9911/telegram-my-id/actions/workflows/release.yml) [![Check](https://github.com/d9911/telegram-my-id/actions/workflows/check.yml/badge.svg)](https://github.com/d9911/telegram-my-id/actions/workflows/check.yml) [![Pages](https://github.com/d9911/telegram-my-id/actions/workflows/pages.yml/badge.svg)](https://github.com/d9911/telegram-my-id/actions/workflows/pages.yml)
 
-<details>
-<summary>Command preview</summary>
+<img src="docs/demo.gif" width="900" alt="The preview page answers commands: a random number, a choice from a list, and a change of language">
 
-![Local command preview with demonstration data](assets/screenshots/commands.png)
+</div>
 
-</details>
+## What it can do
 
-<details>
-<summary>Connection settings</summary>
+<table>
+<tr>
+<td width="33%" valign="top"><h3>🪪 Your ID</h3>the number, your profile, and a few facts: how many digits, their sum, even or odd; in a group, also the ID of the chat</td>
+<td width="33%" valign="top"><h3>🌍 Six languages</h3>English, Russian, Spanish, Korean, Japanese, and Chinese</td>
+<td width="33%" valign="top"><h3>🎲 A number from a range</h3>a die, a lottery, a queue; negative numbers work too, and the chance is shown</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h3>🎯 A choice from a list</h3>send the options separated by commas, and the bot picks one</td>
+<td width="33%" valign="top"><h3>🖥️ A window for the bot</h3>start, stop, status, and a journal of the last 150 events</td>
+<td width="33%" valign="top"><h3>👀 Preview of the replies</h3>every command in every language, without sending anything</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><h3>🌙 Works in the background</h3>the bot can go on after the window is closed</td>
+<td width="33%" valign="top"><h3>🔄 Updates on request</h3>finds a new release, compares the checksum, and opens the installer</td>
+<td width="33%" valign="top"><h3>🔒 Careful with the token</h3>it is hidden in the journal and never written to the settings</td>
+</tr>
+</table>
 
-![Connection settings with no credentials shown](assets/screenshots/settings.png)
+## Screens
 
-</details>
+<table>
+<tr>
+<td colspan="2" valign="top"><img src="docs/screenshots/overview.png" alt="Overview"><br><b>Overview</b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/commands.png" alt="Commands"><br><b>Commands</b></td>
+<td width="50%" valign="top"><img src="docs/screenshots/settings.png" alt="Settings"><br><b>Settings</b></td>
+</tr>
+</table>
 
-## Features
-
-| Area | Behavior |
-| --- | --- |
-| Bot control | Manual start, cancellable connection, stop, and bounded dispatcher shutdown |
-| Connection | Checks the bot with Telegram before starting long polling; shows its username and ID |
-| Journal | Last 150 events in memory, credential redaction, no automatic log files |
-| Credentials | Read a selected `.env`, or enter a masked token for the current app session |
-| Settings | Saves only the `.env` path and data-folder path, never the bot token |
-| Preview | Seven commands in four languages, using existing formatters and synthetic data |
-| Storage | Existing language JSON format, atomic replacement, and a per-folder runtime lock |
-| Appearance | Warm cream canvas, teal/lavender/peach/ochre/pink cards, a 3D clay badge |
-
-Opening the app does not start the bot. Network requests begin after **Запустить бота**
-(Start bot). The app uses long polling and does not automatically remove an existing webhook.
-Do not run the same bot token in multiple polling clients at once.
-
-## Quick start on macOS
-
-1. Run `make setup`, `make doctor`, then `make local`; install the app from the DMG and open it from Applications. Building requires Python 3.11+ as well as Rust and native compiler tools.
-2. Open **Настройки** (Settings). Select your `.env` containing `TELOXIDE_TOKEN`, or
-   choose **Ввести на время сессии** and paste the token from @BotFather.
-   In a macOS file dialog, Cmd+Shift+. reveals hidden files such as `.env`.
-3. Choose the data directory. To reuse an existing language database, choose the
-   old `src/db/data` directory. No files are moved automatically.
-4. Click **Сохранить пути** to remember the paths, then **Запустить бота**.
-5. Once Telegram has confirmed the bot, open it in Telegram and send `/start`.
-
-Stop with **Остановить бота** or Esc. Cmd+Enter starts the bot when it is stopped.
-Enable **Настройки → Закрытие окна → Продолжать работу бота после закрытия приложения** to keep the worker running after the GUI exits. Otherwise, closing the window stops it. Reopening the app reconnects to the worker.
+The interface of the app is in Russian. The buttons are translated below.
 
 ## Bot commands
 
-| Command | Purpose |
-| --- | --- |
-| `/start` | Welcome and language selection |
-| `/info_user` | Your Telegram ID and profile information |
-| `/language` | Choose Russian, English, Spanish, or Korean |
-| `/help` | Available commands |
-| `/random_number` | Generate a number in a supplied range |
-| `/random_choice` | Choose an entry from a comma-separated list |
-| `/test` | Show bot diagnostics and translation examples |
+| Command | Reply |
+|---|---|
+| `/start` | A greeting by name and a choice of language |
+| `/info_user` | Your ID, profile, and facts about the number |
+| `/language` | One of six languages |
+| `/help` | Everything the bot can do |
+| `/random_number` | A number from your range and its chance |
+| `/random_choice` | One item from your list and its chance |
+| `/test` | Self-check: version, texts, statistics |
 
-The bot shows the sender's own information. It is not a service for finding
-private information about arbitrary Telegram accounts.
+## Install
 
-## Configuration and data
+Take the file for your system from the [latest release](https://github.com/d9911/telegram-my-id/releases/latest). GitHub builds all of them from this source code.
 
-`.env.example` documents the required key. Keep your actual `.env` outside the app bundle.
-An optional `TELOXIDE_PROXY` is also supported in the selected file.
-It is read each time the bot starts; its contents are not copied into app preferences.
-A manually entered token lives only in memory until the application closes.
+| System | File | How to install |
+|---|---|---|
+| <img alt="macOS 11+" src="https://img.shields.io/badge/macOS%2011%2B-000000?style=for-the-badge&amp;logo=apple&amp;logoColor=white"> | `TelegramMyID-…-macos-universal.dmg` | open the DMG and drag the app to Applications |
+| <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows%2010%2F11-0078D4?style=for-the-badge"> | `TelegramMyID-…-windows-x86_64-setup.exe` | run the file; administrator rights are not needed |
+| <img alt="Ubuntu 24.04" src="https://img.shields.io/badge/Ubuntu%2024.04-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white"> | `telegram-my-id_…_amd64.deb`, `…_arm64.deb` | `sudo apt install ./telegram-my-id_*.deb` |
 
-On macOS, the default desktop locations are:
+<details>
+<summary><b>First start: warnings of the system</b></summary>
 
-```text
-~/Library/Application Support/TelegramMyID/settings.json
-~/Library/Application Support/TelegramMyID/data/languages.json
+The files are not signed with a paid certificate. **macOS:** open System Settings → Privacy & Security and choose Open Anyway. **Windows:** choose More info, then Run anyway.
+
+</details>
+
+To update, open **Настройки** (Settings) and press **Проверить обновления** (Check for updates). The app goes online for this only after the press.
+
+## Quick start
+
+1. Write to [@BotFather](https://t.me/BotFather), create a bot, and copy its token.
+2. Install the app from the table above and open it.
+3. Open **Настройки** (Settings) and choose your `.env` file or paste the token for this session.
+4. Press **Запустить бота** (Start the bot) and send `/start` to your bot in Telegram.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["Message in Telegram"] --> B["bootstrap: long polling"]
+  B --> C["application: the command"]
+  C --> D["domain: rules and texts"]
+  C --> E["infrastructure: language file"]
+  D --> F["Reply in the language of the user"]
+  E --> F
+  G["Desktop window: start and stop"] -.-> B
 ```
 
-The data folder can be changed in the UI. Existing JSON files use the same
-`{"languages":{"100000001":"ru"}}` structure. A malformed database is reported
-instead of being silently replaced. The `bot.lock` file may remain after shutdown;
-the operating-system lock, rather than the file's existence, controls ownership.
+The Rust code follows the hexagonal architecture; details are in [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
-## Development and packaging
+## How a release is made
 
-Use Rust 1.94+ and Xcode Command Line Tools. Run from the repository directory:
+A new version in `rust/Cargo.toml` on the `master` branch is enough. GitHub Actions does the rest and never releases the same version twice.
+
+```mermaid
+flowchart LR
+  A["New version in master"] --> B["universal DMG for macOS"]
+  A --> C["EXE for Windows"]
+  A --> D["two DEB for Ubuntu"]
+  B --> E["install checks and checksums"]
+  C --> E
+  D --> E
+  E --> F["GitHub release"]
+  F --> G["updates button in the app"]
+```
+
+## Build it yourself
+
+You need Rust 1.94+ and Python 3.11+; on macOS, also Xcode Command Line Tools.
+
+```bash
+git clone https://github.com/d9911/telegram-my-id.git
+cd telegram-my-id
+make setup
+make local
+```
+
+## Commands of the project
+
+Run them from the root of the repository. On Windows without Make, use `./common/package.ps1 <action>`.
 
 | Command | Action |
-| --- | --- |
-| `make` / `make dev` | Build and open the development GUI |
-| `make build` | Build GUI + CLI and the native installer |
-| `make run` | Open an existing release without rebuilding |
-| `make start` | Build and open the release |
-| `make cli` | Run the headless Telegram bot |
-| `make check` | Formatting, strict Clippy, and tests |
-| `make icons` | Re-export PNG, macOS ICNS, and ICO assets |
+|---|---|
+| `make`, `make dev` | Run the app from the sources |
+| `make cli` | Run the bot in the terminal, without a window |
+| `make local` | Build the app and open its installer |
+| `make all` | Build the installers for all systems; Windows and Ubuntu need Docker |
+| `make build` | Build the app and the installer |
+| `make run` | Open the last build |
+| `make version` | Change the version in every file; `NEW=0.2.3` |
+| `make check` | Formatting, Clippy, and Rust tests |
+| `make site` | Open the preview page at [localhost:8000](http://localhost:8000) |
+| `make site-check` | Check the preview page and its texts |
+| `make help` | Show the actions of the app |
 
-Packaging reads only the executable, plist, public assets, README files, and licenses.
-It does not package `.env`, saved settings, or user-language databases. The default
-signature is local ad hoc; use `TELEGRAM_MY_ID_SIGNING_IDENTITY` for an existing signing
-identity. Notarization and publication are not performed.
+## Structure
 
-The current release package targets macOS on the architecture of the build machine.
-Windows and Linux runtime behavior have not been verified. The ICO asset is supplied;
-no Windows release package is claimed.
-
-Headless mode preserves the `telegram-bot` binary and legacy data location:
-
-```sh
-RUST_LOG=info cargo run --locked --bin telegram-bot
+```text
+makefile        all commands start here
+common/         scripts behind the commands
+rust/           the Rust project
+  src/
+    domain/          rules of the bot
+    application/     commands and handlers
+    infrastructure/  files, settings, Telegram keyboards
+    presentation/    desktop window
+    bootstrap/       connects the layers and runs the bot
+    locales/         texts of the bot
+  assets/       icons and fonts
+  packaging/    installer settings
+index.html      preview page
+site/           its styles, scripts, and translations
+docs/           documentation and screenshots
 ```
 
-It reads `TELOXIDE_TOKEN` from the environment or local `.env`, uses `src/db/data`
-by default, and accepts an explicit `TELEGRAM_MY_ID_DATA_DIR`. Ctrl+C stops it.
-To share a database with the desktop app, configure the same absolute data directory.
+## Technologies
 
-## Verification
+| Technology | What it does here | Where |
+|---|---|---|
+| <img alt="Rust 1.94+" src="https://img.shields.io/badge/Rust%201.94%2B-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white"> | the bot and the window, without a separate runtime | [rust/src](rust/src) |
+| <img alt="teloxide 0.17" src="https://img.shields.io/badge/teloxide%200.17-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"> | talks to the Telegram Bot API | [rust/src/bootstrap/runtime.rs](rust/src/bootstrap/runtime.rs) |
+| <img alt="Tokio 1.54" src="https://img.shields.io/badge/Tokio%201.54-4B5563?style=for-the-badge"> | runs the bot and its timers at the same time | [rust/src/bootstrap/runtime.rs](rust/src/bootstrap/runtime.rs) |
+| <img alt="reqwest 0.12" src="https://img.shields.io/badge/reqwest%200.12-0B6B3F?style=for-the-badge"> | HTTPS requests and the optional proxy | [rust/src/bootstrap/runtime.rs](rust/src/bootstrap/runtime.rs) |
+| <img alt="egui 0.35" src="https://img.shields.io/badge/egui%200.35-E8743B?style=for-the-badge"> | draws the window: outlines, hatching, and the badge are drawn in code | [rust/src/presentation/desktop/sketch.rs](rust/src/presentation/desktop/sketch.rs) |
+| <img alt="OpenGL" src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&amp;logo=opengl&amp;logoColor=white"> | puts the drawing on the screen | [rust/Cargo.toml](rust/Cargo.toml) |
+| <img alt="AccessKit" src="https://img.shields.io/badge/AccessKit-333333?style=for-the-badge"> | makes the window readable for screen readers | [rust/Cargo.toml](rust/Cargo.toml) |
+| <img alt="rfd 0.17" src="https://img.shields.io/badge/rfd%200.17-55685C?style=for-the-badge"> | system windows for choosing a file or a folder | [rust/src/presentation/desktop/views.rs](rust/src/presentation/desktop/views.rs) |
+| <img alt="serde" src="https://img.shields.io/badge/serde-B3261E?style=for-the-badge"> | settings and the chosen languages in JSON | [rust/src/infrastructure/settings.rs](rust/src/infrastructure/settings.rs) |
+| <img alt="rand 0.10" src="https://img.shields.io/badge/rand%200.10-7AC132?style=for-the-badge"> | random numbers and choices | [rust/src/domain/services/random_service.rs](rust/src/domain/services/random_service.rs) |
+| <img alt="dotenvy 0.15" src="https://img.shields.io/badge/dotenvy%200.15-8A8000?style=for-the-badge"> | reads the token and the proxy from a file | [rust/src/infrastructure/settings.rs](rust/src/infrastructure/settings.rs) |
+| <img alt="chrono 0.4" src="https://img.shields.io/badge/chrono%200.4-2D6CDF?style=for-the-badge"> | time in the journal | [rust/src/presentation/desktop/mod.rs](rust/src/presentation/desktop/mod.rs) |
+| <img alt="Python 3.11+" src="https://img.shields.io/badge/Python%203.11%2B-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"> | builds and checks the packages | [common/project.py](common/project.py) |
+| <img alt="dmgbuild" src="https://img.shields.io/badge/dmgbuild-555555?style=for-the-badge&amp;logo=apple&amp;logoColor=white"> | the image for macOS | [common/project.py](common/project.py) |
+| <img alt="NSIS" src="https://img.shields.io/badge/NSIS-01B0F0?style=for-the-badge&amp;logo=nsis&amp;logoColor=white"> | the installer for Windows | [rust/packaging/installer.nsi](rust/packaging/installer.nsi) |
+| <img alt="MinGW-w64" src="https://img.shields.io/badge/MinGW--w64-4C6B8A?style=for-the-badge&amp;logo=mingww64&amp;logoColor=white"> | compiles the Windows version on Linux | [rust/packaging/container/Dockerfile](rust/packaging/container/Dockerfile) |
+| <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"> | builds the Windows and Ubuntu packages on a Mac | [rust/packaging/container/Dockerfile](rust/packaging/container/Dockerfile) |
+| <img alt="SHA-256" src="https://img.shields.io/badge/SHA--256-4B5563?style=for-the-badge"> | compares a downloaded update with its checksum | [rust/src/infrastructure/update.rs](rust/src/infrastructure/update.rs) |
+| <img alt="GNU Make" src="https://img.shields.io/badge/GNU%20Make-A42E2B?style=for-the-badge&amp;logo=gnu&amp;logoColor=white"> | one entry for all commands | [makefile](makefile) |
+| <img alt="HTML, CSS, JavaScript" src="https://img.shields.io/badge/HTML%2C%20CSS%2C%20JavaScript-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"> | the preview page, without frameworks | [site](site) |
+| <img alt="Node.js 22" src="https://img.shields.io/badge/Node.js%2022-5FA04E?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"> | checks the page and exports the texts of the bot to it | [common/export-locales.mjs](common/export-locales.mjs) |
+| <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"> | checks every push, makes the releases, publishes the page | [.github/workflows](.github/workflows) |
+| <img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"> | gives the installers and tells the app about new versions | [.github/workflows/release.yml](.github/workflows/release.yml) |
+| <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"> | hosts the preview page | [.github/workflows/pages.yml](.github/workflows/pages.yml) |
 
-```sh
-cargo fmt --all -- --check
-cargo clippy --locked --all-targets --all-features -- -D warnings
-cargo test --locked
-```
+## Good to know
 
-Tests cover existing command names and random functions, previews in all four languages,
-credential validation/redaction, storage round trips, malformed-file preservation,
-cancellation, runtime locking, and connection/polling/shutdown against a loopback-only API.
-No live Telegram messages are sent by the tests. Live operation with a real token needs
-checking separately by the bot owner.
+- The bot shows only the data of the person who writes to it. It does not search for other accounts.
+- Use a token in one running copy only. Other systems and installers: [INSTALLERS.md](docs/INSTALLERS.md) (in Russian).
+- The bot reads `TELOXIDE_TOKEN` and the optional `TELOXIDE_PROXY` from `.env`; see [.env.example](.env.example).
+- The app saves only the paths to `.env` and to the data folder. A pasted token stays in memory until the bot stops.
+- Chosen languages are kept in `languages.json` in the data folder. On macOS it is `~/Library/Application Support/TelegramMyID/data`; `make cli` uses `rust/src/db/data`.
+- The bot can go on after the window is closed: [BACKGROUND.md](docs/BACKGROUND.md) (in Russian).
 
-## Project layout
+## Author and licences
 
-| Path | Responsibility |
-| --- | --- |
-| `src/main.rs`, `src/desktop/` | Native window, design tokens, previews, worker control |
-| `src/runtime.rs` | Shared Telegram dispatcher and shutdown |
-| `src/settings.rs` | Credential validation, redaction, and path-only preferences |
-| `src/bin/telegram-bot.rs` | Headless entry point |
-| `src/application/`, `src/domain/` | Existing handlers, use cases, and domain services |
-| `src/infrastructure/` | Telegram and file-storage adapters |
-| `src/locales/` | RU / EN / ES / KO translations |
-| `assets/`, `scripts/`, `packaging/` | Icons, fonts, screenshots, and packaging |
+Denis Gutsuliak ([d9911.org](https://d9911.org/)), 2025–2026.
 
-## Assets and license
+The project is distributed under the [GNU GPL v3](LICENSE).
 
-The clay badge was generated for this project; the original source and exports are in
-`assets/icons/`. Icon export uses Node.js and macOS `sips`; normal app builds and runtime
-need no Node.js or NVM setup. All fonts are bundled, so previews do not fetch web fonts.
+| Font or library | Licence |
+|---|---|
+| Inter, Shantell Sans, Noto Sans KR, Noto Sans SC, Noto Emoji | SIL OFL 1.1; [texts of the licences are next to the fonts](rust/assets/fonts) |
+| Rubik | [SIL OFL 1.1](site/fonts/Rubik-OFL.txt) |
+| Libraries of the bot and the window | MIT / Apache-2.0 |
 
-Inter, Noto Sans KR, and Noto Emoji are distributed with their SIL Open Font Licenses in
-[assets/fonts](assets/fonts). Their upstream sources are the Google Fonts repositories:
-[Inter](https://github.com/google/fonts/tree/main/ofl/inter),
-[Noto Sans KR](https://github.com/google/fonts/tree/main/ofl/notosanskr),
-[Noto Emoji](https://github.com/google/fonts/tree/main/ofl/notoemoji).
+Found a problem? [Report it](https://github.com/d9911/telegram-my-id/issues).
 
-Project terms: [LICENSE](LICENSE). Author: [d9911](https://github.com/d9911).
-
-
-## Native installers
-
-Run `make setup`, `make doctor`, then `make local` to build the current sources and
-open the native installer. `make run` opens the existing release. Windows also has
-`./package.ps1 setup`, `./package.ps1 doctor`, and `./package.ps1 local`, without GNU Make.
-Both GUI and headless binaries are packaged. Outside a checkout, the CLI defaults
-to per-user data storage when no legacy `src/db/data` or explicit data directory exists.
-See [docs/INSTALLERS.md](docs/INSTALLERS.md) for dependencies, outputs and verified platforms.
-
-
-Background behavior, credential lifetime and local stop commands: [docs/BACKGROUND.md](docs/BACKGROUND.md).
+<img alt="GNU GPL v3" src="https://img.shields.io/badge/GNU%20GPL%20v3-A42E2B?style=for-the-badge&amp;logo=gnu&amp;logoColor=white"> <img alt="SIL OFL 1.1" src="https://img.shields.io/badge/SIL%20OFL%201.1-4B5563?style=for-the-badge"> <img alt="MIT / Apache-2.0" src="https://img.shields.io/badge/MIT%20%2F%20Apache--2.0-2D6CDF?style=for-the-badge">
